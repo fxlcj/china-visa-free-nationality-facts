@@ -804,7 +804,7 @@
     {
       "id": 45,
       "topic": "entry_nationality",
-      "claim_en": "Brunei is on China's unilateral visa-free list (亚洲 7 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption carries no announced end date. The 30 days count from 00:00 on the day after entry.",
+      "claim_en": "Brunei is no longer on China's unilateral visa-free list: the Foreign Ministry's Consular Department moved it off the list on 1 December 2026. Brunei nationals have not lost visa-free entry — their exemption for ordinary-passport holders is long-standing and has no end date. It covers business, tourism, family visits, exchange visits or transit for up to 30 days, counted from 00:00 on the day after entry.",
       "claim_zh": "文莱在中国单方面免签名单内（亚洲 7 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；该免签安排未设结束期限。停留期自入境次日零时起算。",
       "value": "30 days; no end date announced",
       "unit": "days",
@@ -813,7 +813,7 @@
         "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
         "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
       },
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-31",
       "recheck_by": "2027-12-31",
       "added_from": "db-backfill",
       "db_fact_id": 780,
