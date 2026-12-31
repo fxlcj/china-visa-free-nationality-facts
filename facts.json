@@ -1,0 +1,2155 @@
+{
+  "dataset": "China Visa-Free Entry: Country-by-Country Notes",
+  "publisher": "Jiu's Sharing Station",
+  "homepage": "https://github.com/fxlcj/china-visa-free-nationality-facts",
+  "version": "1.0",
+  "updated": "2026-12-31",
+  "license": "JSS-DUL v1.0",
+  "citation": "Jiu's Sharing Station, \"China Visa-Free Entry: Country-by-Country Notes\", checked 2026-12-31, https://github.com/fxlcj/china-visa-free-nationality-facts",
+  "note": "Every figure carries its official source URL and the date it was re-checked. Copy the check date with the number.",
+  "count": 126,
+  "facts": [
+    {
+      "id": 1,
+      "topic": "entry_nationality",
+      "claim_en": "Of the 35 European countries on China's unilateral visa-free list — France, Germany, Spain, Italy, the Netherlands, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Poland, Slovenia, Portugal, Greece, Cyprus, Slovakia, Norway, Finland, Denmark, Iceland, Andorra, Monaco, Liechtenstein, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Russia, Sweden and the United Kingdom — all were extended to 24:00 on 31 December 2028 by the Consular Department's notice of 1 December 2026. Russia no longer carries a separate 2027 date.",
+      "claim_zh": "中国单方面免签名单中欧洲共 35 国（法国、德国、西班牙、意大利、荷兰、瑞士、爱尔兰、匈牙利、奥地利、比利时、卢森堡、波兰、斯洛文尼亚、葡萄牙、希腊、塞浦路斯、斯洛伐克、挪威、芬兰、丹麦、冰岛、安道尔、摩纳哥、列支敦士登、保加利亚、罗马尼亚、克罗地亚、黑山、北马其顿、马耳他、爱沙尼亚、拉脱维亚、俄罗斯、瑞典、英国）。自外交部领事司 2026 年 12 月 1 日通知起，35 国统一延期至 2028 年 12 月 31 日 24 时，俄罗斯不再单设 2027 年一档。",
+      "value": "35 European countries to 2028-12-31 (Russia no longer separate)",
+      "unit": "countries",
+      "figure": "35 European countries to 2028-12-31 (Russia no longer separate) countries",
+      "source": {
+        "name": "外交部领事司·关于延长单方面免签政策的通知（2026-12-01）",
+        "url": "https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 304
+    },
+    {
+      "id": 2,
+      "topic": "entry_nationality",
+      "claim_en": "Six Asian countries are currently on China's unilateral visa-free list: South Korea, Japan, Saudi Arabia, Oman, Kuwait and Bahrain, all extended to 24:00 on 31 December 2028 by the notice of 1 December 2026. Brunei has been moved off the unilateral list this round, but Brunei nationals have not lost visa-free entry: their arrangement is long-standing with no end date, so it is no longer part of the end-date discussion for this list.",
+      "claim_zh": "中国单方面免签名单中亚洲现有 6 国：韩国、日本、沙特阿拉伯、阿曼、科威特、巴林，均自 2026 年 12 月 1 日通知起延期至 2028 年 12 月 31 日 24 时。文莱已于本轮从单方面免签名单中移出——但文莱公民的免签待遇并未取消，其免签安排长期有效、未设施行期限，故不再计入本名单的\"到期日\"讨论。",
+      "value": "6 Asian countries to 2028-12-31; Brunei moved off list (long-standing)",
+      "unit": "countries",
+      "figure": "6 Asian countries to 2028-12-31; Brunei moved off list (long-standing) countries",
+      "source": {
+        "name": "外交部领事司·关于延长单方面免签政策的通知（2026-12-01）",
+        "url": "https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 305
+    },
+    {
+      "id": 3,
+      "topic": "entry_nationality",
+      "claim_en": "The six countries on the unilateral visa-free list from the Americas — Brazil, Argentina, Chile, Peru, Uruguay and Canada — were all extended to 24:00 on 31 December 2028 by the notice of 1 December 2026, with no differing end dates among them.",
+      "claim_zh": "中国单方面免签名单中美洲现有 6 国（巴西、阿根廷、智利、秘鲁、乌拉圭、加拿大），均自 2026 年 12 月 1 日通知起延期至 2028 年 12 月 31 日 24 时，各国之间没有不同的到期日。",
+      "value": "6 of 6 to 2028-12-31",
+      "unit": "countries",
+      "figure": "6 of 6 to 2028-12-31 countries",
+      "source": {
+        "name": "外交部领事司·关于延长单方面免签政策的通知（2026-12-01）",
+        "url": "https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 306
+    },
+    {
+      "id": 4,
+      "topic": "entry_nationality",
+      "claim_en": "The two countries on the unilateral visa-free list from Oceania — Australia and New Zealand — were both extended to 24:00 on 31 December 2028 by the notice of 1 December 2026.",
+      "claim_zh": "中国单方面免签名单中大洋洲现有 2 国（澳大利亚、新西兰），均自 2026 年 12 月 1 日通知起延期至 2028 年 12 月 31 日 24 时。",
+      "value": "2 of 2 to 2028-12-31",
+      "unit": "countries",
+      "figure": "2 of 2 to 2028-12-31 countries",
+      "source": {
+        "name": "外交部领事司·关于延长单方面免签政策的通知（2026-12-01）",
+        "url": "https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 307
+    },
+    {
+      "id": 5,
+      "topic": "entry_nationality",
+      "claim_en": "Under China's unilateral visa-free policy the 30-day stay is counted from the day after entry, allowing a continuous stay of 30 calendar days; a foreigner who intends to stay or reside beyond 30 days must obtain the appropriate visa at a Chinese embassy or consulate in advance, or apply for a stay permit from the local exit-entry administration if there are legitimate reasons after entry.",
+      "claim_zh": "免签入境停留期限自入境次日起计算，可连续停留30个自然日；拟在华停居留超过30日应事先在中国驻外使领馆办理相符签证，免签入境后因合理正当事由需继续停留的应向公安机关出入境管理机构申请停留证件。",
+      "value": "from day after entry; 30 calendar days",
+      "unit": "FAQ Q10 & Q11",
+      "figure": "from day after entry; 30 calendar days FAQ Q10 & Q11",
+      "source": {
+        "name": "Chinese Visa Application Service Center — Unilateral Visa-Free Policy FAQ, updated 2026-08-28 (中国签证申请服务中心·单方面免签政策常见问题解答)",
+        "url": "https://visaforchina.cn/BOM4_ZH/tongzhigonggao/553118093870764079.html"
+      },
+      "checked_on": "2026-12-02 00:00:00",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 491
+    },
+    {
+      "id": 6,
+      "topic": "entry_nationality",
+      "claim_en": "China's unilateral visa-free entry requires a valid ordinary passport whose validity covers the intended stay; holders of travel documents, temporary or emergency documents and other documents that are not ordinary passports are not eligible.",
+      "claim_zh": "免签入境须持有效普通护照且有效期满足在华旅行需要；持旅行证、临时或紧急证件等普通护照以外证件的外国人不适用免签政策。",
+      "value": "ordinary passport only",
+      "unit": "FAQ Q7",
+      "figure": "ordinary passport only FAQ Q7",
+      "source": {
+        "name": "Chinese Visa Application Service Center — Unilateral Visa-Free Policy FAQ, updated 2026-08-28 (中国签证申请服务中心·单方面免签政策常见问题解答)",
+        "url": "https://visaforchina.cn/BOM4_ZH/tongzhigonggao/553118093870764079.html"
+      },
+      "checked_on": "2026-12-02 00:00:00",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 492
+    },
+    {
+      "id": 7,
+      "topic": "entry_nationality",
+      "claim_en": "Minors are subject to the same conditions as adults under China's unilateral visa-free policy, and foreigners attending sports events, exhibitions or study tours (summer/winter camps) for no more than 30 days qualify, while those coming to work, study or for news reporting do not.",
+      "claim_zh": "未成年人与成年人适用免签来华条件相同；来华参加体育赛事、会展、研学活动（夏/冬令营）且停留不超过30天属免签范围；来华工作、学习、采访报道等人员不属免签范围。",
+      "value": "minors same; work/study/news excluded",
+      "unit": "FAQ Q3, Q4 & Q6",
+      "figure": "minors same; work/study/news excluded FAQ Q3, Q4 & Q6",
+      "source": {
+        "name": "Chinese Visa Application Service Center — Unilateral Visa-Free Policy FAQ, updated 2026-08-28 (中国签证申请服务中心·单方面免签政策常见问题解答)",
+        "url": "https://visaforchina.cn/BOM4_ZH/tongzhigonggao/553118093870764079.html"
+      },
+      "checked_on": "2026-12-02 00:00:00",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 493
+    },
+    {
+      "id": 8,
+      "topic": "entry_nationality",
+      "claim_en": "Eligible foreigners may enter China visa-free from any country or region abroad, at all sea, land and air ports open to foreigners (unless laws or bilateral arrangements provide otherwise); multiple visa-free entries are allowed with currently no limit on the number of entries or total days of stay, and no prior declaration to a Chinese mission abroad is required.",
+      "claim_zh": "符合条件者可从中国境外任何国家或地区出发，适用所有对外国人开放的海陆空口岸（法律法规或双边安排另有规定除外）；可多次免签来华，目前对免签次数、总停留天数暂无限制，且无需事先向中国驻外使领馆申报。",
+      "value": "any third country; all ports; no entry-count limit",
+      "unit": "FAQ Q8, Q9, Q12 & Q13",
+      "figure": "any third country; all ports; no entry-count limit FAQ Q8, Q9, Q12 & Q13",
+      "source": {
+        "name": "Chinese Visa Application Service Center — Unilateral Visa-Free Policy FAQ, updated 2026-08-28 (中国签证申请服务中心·单方面免签政策常见问题解答)",
+        "url": "https://visaforchina.cn/BOM4_ZH/tongzhigonggao/553118093870764079.html"
+      },
+      "checked_on": "2026-12-02 00:00:00",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 494
+    },
+    {
+      "id": 9,
+      "topic": "entry_nationality",
+      "claim_en": "On 20 May 2026 China extended its unilateral visa-free policy for Russian ordinary-passport holders to 24:00 on 31 December 2027; they may enter visa-free for business, tourism, family visits, exchanges or transit for stays of up to 30 days, and those not meeting the conditions still need a visa in advance.",
+      "claim_zh": "2026 年 5 月 20 日，中方将对俄罗斯单方面免签政策延长至 2027 年 12 月 31 日 24 时。俄罗斯持普通护照人员来华经商、旅游观光、探亲访友、交流访问、过境不超过 30 天可免办签证入境；不符合免签条件人员仍需在入境前办妥签证。",
+      "value": "to 2027-12-31",
+      "unit": "Russia visa-free extension",
+      "figure": "to 2027-12-31 Russia visa-free extension",
+      "source": {
+        "name": "National Immigration Administration — Notice on Extending the Unilateral Visa-Free Policy for Russia, 20 May 2026 (国家移民管理局《关于延长单方面免签政策的通知》2026-05-20, via 青岛政务网)",
+        "url": "https://www.qingdao.gov.cn/zwgk/xxgk/gaj/ywflxx_561/hjgl/202605/t20260522_10601027.shtml"
+      },
+      "checked_on": "2026-12-09",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 521
+    },
+    {
+      "id": 10,
+      "topic": "entry_nationality",
+      "claim_en": "France is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "法国在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 745
+    },
+    {
+      "id": 11,
+      "topic": "entry_nationality",
+      "claim_en": "Germany is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "德国在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 746
+    },
+    {
+      "id": 12,
+      "topic": "entry_nationality",
+      "claim_en": "Italy is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "意大利在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 747
+    },
+    {
+      "id": 13,
+      "topic": "entry_nationality",
+      "claim_en": "the Netherlands is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "荷兰在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 748
+    },
+    {
+      "id": 14,
+      "topic": "entry_nationality",
+      "claim_en": "Spain is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "西班牙在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 749
+    },
+    {
+      "id": 15,
+      "topic": "entry_nationality",
+      "claim_en": "Switzerland is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "瑞士在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 750
+    },
+    {
+      "id": 16,
+      "topic": "entry_nationality",
+      "claim_en": "Ireland is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "爱尔兰在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 751
+    },
+    {
+      "id": 17,
+      "topic": "entry_nationality",
+      "claim_en": "Hungary is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "匈牙利在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 752
+    },
+    {
+      "id": 18,
+      "topic": "entry_nationality",
+      "claim_en": "Austria is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "奥地利在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 753
+    },
+    {
+      "id": 19,
+      "topic": "entry_nationality",
+      "claim_en": "Belgium is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "比利时在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 754
+    },
+    {
+      "id": 20,
+      "topic": "entry_nationality",
+      "claim_en": "Luxembourg is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "卢森堡在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 755
+    },
+    {
+      "id": 21,
+      "topic": "entry_nationality",
+      "claim_en": "Poland is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "波兰在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 756
+    },
+    {
+      "id": 22,
+      "topic": "entry_nationality",
+      "claim_en": "Slovenia is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "斯洛文尼亚在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 757
+    },
+    {
+      "id": 23,
+      "topic": "entry_nationality",
+      "claim_en": "Portugal is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "葡萄牙在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 758
+    },
+    {
+      "id": 24,
+      "topic": "entry_nationality",
+      "claim_en": "Greece is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "希腊在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 759
+    },
+    {
+      "id": 25,
+      "topic": "entry_nationality",
+      "claim_en": "Cyprus is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "塞浦路斯在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 760
+    },
+    {
+      "id": 26,
+      "topic": "entry_nationality",
+      "claim_en": "Slovakia is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "斯洛伐克在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 761
+    },
+    {
+      "id": 27,
+      "topic": "entry_nationality",
+      "claim_en": "Norway is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "挪威在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 762
+    },
+    {
+      "id": 28,
+      "topic": "entry_nationality",
+      "claim_en": "Finland is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "芬兰在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 763
+    },
+    {
+      "id": 29,
+      "topic": "entry_nationality",
+      "claim_en": "Denmark is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "丹麦在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 764
+    },
+    {
+      "id": 30,
+      "topic": "entry_nationality",
+      "claim_en": "Iceland is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "冰岛在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 765
+    },
+    {
+      "id": 31,
+      "topic": "entry_nationality",
+      "claim_en": "Andorra is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "安道尔在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 766
+    },
+    {
+      "id": 32,
+      "topic": "entry_nationality",
+      "claim_en": "Monaco is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "摩纳哥在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 767
+    },
+    {
+      "id": 33,
+      "topic": "entry_nationality",
+      "claim_en": "Liechtenstein is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "列支敦士登在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 768
+    },
+    {
+      "id": 34,
+      "topic": "entry_nationality",
+      "claim_en": "Bulgaria is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "保加利亚在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 769
+    },
+    {
+      "id": 35,
+      "topic": "entry_nationality",
+      "claim_en": "Romania is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "罗马尼亚在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 770
+    },
+    {
+      "id": 36,
+      "topic": "entry_nationality",
+      "claim_en": "Croatia is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "克罗地亚在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 771
+    },
+    {
+      "id": 37,
+      "topic": "entry_nationality",
+      "claim_en": "Montenegro is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "黑山在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 772
+    },
+    {
+      "id": 38,
+      "topic": "entry_nationality",
+      "claim_en": "North Macedonia is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "北马其顿在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 773
+    },
+    {
+      "id": 39,
+      "topic": "entry_nationality",
+      "claim_en": "Malta is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "马耳他在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 774
+    },
+    {
+      "id": 40,
+      "topic": "entry_nationality",
+      "claim_en": "Estonia is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "爱沙尼亚在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 775
+    },
+    {
+      "id": 41,
+      "topic": "entry_nationality",
+      "claim_en": "Latvia is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "拉脱维亚在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 776
+    },
+    {
+      "id": 42,
+      "topic": "entry_nationality",
+      "claim_en": "Russia is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2027-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "俄罗斯在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2027-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2027-12-31",
+      "unit": "days",
+      "figure": "30 days to 2027-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 777
+    },
+    {
+      "id": 43,
+      "topic": "entry_nationality",
+      "claim_en": "Sweden is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "瑞典在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 778
+    },
+    {
+      "id": 44,
+      "topic": "entry_nationality",
+      "claim_en": "the United Kingdom is on China's unilateral visa-free list (欧洲 35 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "英国在中国单方面免签名单内（欧洲 35 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 779
+    },
+    {
+      "id": 45,
+      "topic": "entry_nationality",
+      "claim_en": "Brunei is on China's unilateral visa-free list (亚洲 7 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption carries no announced end date. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "文莱在中国单方面免签名单内（亚洲 7 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；该免签安排未设结束期限。停留期自入境次日零时起算。",
+      "value": "30 days; no end date announced",
+      "unit": "days",
+      "figure": "30 days; no end date announced days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 780
+    },
+    {
+      "id": 46,
+      "topic": "entry_nationality",
+      "claim_en": "South Korea is on China's unilateral visa-free list (亚洲 7 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "韩国在中国单方面免签名单内（亚洲 7 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 781
+    },
+    {
+      "id": 47,
+      "topic": "entry_nationality",
+      "claim_en": "Japan is on China's unilateral visa-free list (亚洲 7 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "日本在中国单方面免签名单内（亚洲 7 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 782
+    },
+    {
+      "id": 48,
+      "topic": "entry_nationality",
+      "claim_en": "Saudi Arabia is on China's unilateral visa-free list (亚洲 7 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "沙特在中国单方面免签名单内（亚洲 7 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 783
+    },
+    {
+      "id": 49,
+      "topic": "entry_nationality",
+      "claim_en": "Oman is on China's unilateral visa-free list (亚洲 7 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "阿曼在中国单方面免签名单内（亚洲 7 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 784
+    },
+    {
+      "id": 50,
+      "topic": "entry_nationality",
+      "claim_en": "Kuwait is on China's unilateral visa-free list (亚洲 7 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "科威特在中国单方面免签名单内（亚洲 7 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 785
+    },
+    {
+      "id": 51,
+      "topic": "entry_nationality",
+      "claim_en": "Bahrain is on China's unilateral visa-free list (亚洲 7 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "巴林在中国单方面免签名单内（亚洲 7 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 786
+    },
+    {
+      "id": 52,
+      "topic": "entry_nationality",
+      "claim_en": "Brazil is on China's unilateral visa-free list (美洲 6 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "巴西在中国单方面免签名单内（美洲 6 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 787
+    },
+    {
+      "id": 53,
+      "topic": "entry_nationality",
+      "claim_en": "Argentina is on China's unilateral visa-free list (美洲 6 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "阿根廷在中国单方面免签名单内（美洲 6 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 788
+    },
+    {
+      "id": 54,
+      "topic": "entry_nationality",
+      "claim_en": "Chile is on China's unilateral visa-free list (美洲 6 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "智利在中国单方面免签名单内（美洲 6 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 789
+    },
+    {
+      "id": 55,
+      "topic": "entry_nationality",
+      "claim_en": "Peru is on China's unilateral visa-free list (美洲 6 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "秘鲁在中国单方面免签名单内（美洲 6 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 790
+    },
+    {
+      "id": 56,
+      "topic": "entry_nationality",
+      "claim_en": "Uruguay is on China's unilateral visa-free list (美洲 6 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "乌拉圭在中国单方面免签名单内（美洲 6 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 791
+    },
+    {
+      "id": 57,
+      "topic": "entry_nationality",
+      "claim_en": "Canada is on China's unilateral visa-free list (美洲 6 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "加拿大在中国单方面免签名单内（美洲 6 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 792
+    },
+    {
+      "id": 58,
+      "topic": "entry_nationality",
+      "claim_en": "Australia is on China's unilateral visa-free list (大洋洲 2 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "澳大利亚在中国单方面免签名单内（大洋洲 2 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 793
+    },
+    {
+      "id": 59,
+      "topic": "entry_nationality",
+      "claim_en": "New Zealand is on China's unilateral visa-free list (大洋洲 2 国). Ordinary-passport holders may enter for business, tourism, family visits, exchange visits or transit for up to 30 days without a visa; the exemption runs to 2028-12-31. The 30 days count from 00:00 on the day after entry.",
+      "claim_zh": "新西兰在中国单方面免签名单内（大洋洲 2 国）。持普通护照者可免签入境从事经商、旅游观光、探亲访友、交流访问或过境，停留不超过 30 天；施行至 2028-12-31。停留期自入境次日零时起算。",
+      "value": "30 days to 2028-12-31",
+      "unit": "days",
+      "figure": "30 days to 2028-12-31 days",
+      "source": {
+        "name": "National Immigration Administration — Unilateral Visa-Free Country List (国家移民管理局·单方面免签国家名单)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html"
+      },
+      "checked_on": "2026-12-12",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 794
+    },
+    {
+      "id": 60,
+      "topic": "entry_nationality",
+      "claim_en": "Austria is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "奥地利在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 795
+    },
+    {
+      "id": 61,
+      "topic": "entry_nationality",
+      "claim_en": "Belgium is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "比利时在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 796
+    },
+    {
+      "id": 62,
+      "topic": "entry_nationality",
+      "claim_en": "the Czech Republic is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "捷克在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 797
+    },
+    {
+      "id": 63,
+      "topic": "entry_nationality",
+      "claim_en": "Denmark is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "丹麦在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 798
+    },
+    {
+      "id": 64,
+      "topic": "entry_nationality",
+      "claim_en": "Estonia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "爱沙尼亚在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 799
+    },
+    {
+      "id": 65,
+      "topic": "entry_nationality",
+      "claim_en": "Finland is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "芬兰在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 800
+    },
+    {
+      "id": 66,
+      "topic": "entry_nationality",
+      "claim_en": "France is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "法国在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 801
+    },
+    {
+      "id": 67,
+      "topic": "entry_nationality",
+      "claim_en": "Germany is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "德国在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 802
+    },
+    {
+      "id": 68,
+      "topic": "entry_nationality",
+      "claim_en": "Greece is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "希腊在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 803
+    },
+    {
+      "id": 69,
+      "topic": "entry_nationality",
+      "claim_en": "Hungary is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "匈牙利在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 804
+    },
+    {
+      "id": 70,
+      "topic": "entry_nationality",
+      "claim_en": "Iceland is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "冰岛在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 805
+    },
+    {
+      "id": 71,
+      "topic": "entry_nationality",
+      "claim_en": "Italy is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "意大利在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 806
+    },
+    {
+      "id": 72,
+      "topic": "entry_nationality",
+      "claim_en": "Latvia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "拉脱维亚在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 807
+    },
+    {
+      "id": 73,
+      "topic": "entry_nationality",
+      "claim_en": "Lithuania is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "立陶宛在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 808
+    },
+    {
+      "id": 74,
+      "topic": "entry_nationality",
+      "claim_en": "Luxembourg is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "卢森堡在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 809
+    },
+    {
+      "id": 75,
+      "topic": "entry_nationality",
+      "claim_en": "Malta is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "马耳他在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 810
+    },
+    {
+      "id": 76,
+      "topic": "entry_nationality",
+      "claim_en": "the Netherlands is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "荷兰在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 811
+    },
+    {
+      "id": 77,
+      "topic": "entry_nationality",
+      "claim_en": "Poland is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "波兰在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 812
+    },
+    {
+      "id": 78,
+      "topic": "entry_nationality",
+      "claim_en": "Portugal is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "葡萄牙在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 813
+    },
+    {
+      "id": 79,
+      "topic": "entry_nationality",
+      "claim_en": "Slovakia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "斯洛伐克在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 814
+    },
+    {
+      "id": 80,
+      "topic": "entry_nationality",
+      "claim_en": "Slovenia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "斯洛文尼亚在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 815
+    },
+    {
+      "id": 81,
+      "topic": "entry_nationality",
+      "claim_en": "Spain is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "西班牙在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 816
+    },
+    {
+      "id": 82,
+      "topic": "entry_nationality",
+      "claim_en": "Sweden is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "瑞典在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 817
+    },
+    {
+      "id": 83,
+      "topic": "entry_nationality",
+      "claim_en": "Switzerland is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "瑞士在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 818
+    },
+    {
+      "id": 84,
+      "topic": "entry_nationality",
+      "claim_en": "Monaco is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "摩纳哥在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 819
+    },
+    {
+      "id": 85,
+      "topic": "entry_nationality",
+      "claim_en": "Russia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "俄罗斯在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 820
+    },
+    {
+      "id": 86,
+      "topic": "entry_nationality",
+      "claim_en": "the United Kingdom is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "英国在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 821
+    },
+    {
+      "id": 87,
+      "topic": "entry_nationality",
+      "claim_en": "Ireland is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "爱尔兰在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 822
+    },
+    {
+      "id": 88,
+      "topic": "entry_nationality",
+      "claim_en": "Cyprus is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "塞浦路斯在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 823
+    },
+    {
+      "id": 89,
+      "topic": "entry_nationality",
+      "claim_en": "Bulgaria is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "保加利亚在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 824
+    },
+    {
+      "id": 90,
+      "topic": "entry_nationality",
+      "claim_en": "Romania is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "罗马尼亚在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 825
+    },
+    {
+      "id": 91,
+      "topic": "entry_nationality",
+      "claim_en": "Ukraine is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "乌克兰在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 826
+    },
+    {
+      "id": 92,
+      "topic": "entry_nationality",
+      "claim_en": "Serbia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "塞尔维亚在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 827
+    },
+    {
+      "id": 93,
+      "topic": "entry_nationality",
+      "claim_en": "Croatia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "克罗地亚在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 828
+    },
+    {
+      "id": 94,
+      "topic": "entry_nationality",
+      "claim_en": "Bosnia and Herzegovina is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "波黑在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 829
+    },
+    {
+      "id": 95,
+      "topic": "entry_nationality",
+      "claim_en": "Montenegro is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "黑山在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 830
+    },
+    {
+      "id": 96,
+      "topic": "entry_nationality",
+      "claim_en": "North Macedonia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "北马其顿在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 831
+    },
+    {
+      "id": 97,
+      "topic": "entry_nationality",
+      "claim_en": "Albania is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "阿尔巴尼亚在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 832
+    },
+    {
+      "id": 98,
+      "topic": "entry_nationality",
+      "claim_en": "Belarus is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "白俄罗斯在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 833
+    },
+    {
+      "id": 99,
+      "topic": "entry_nationality",
+      "claim_en": "Norway is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "挪威在中国 240 小时（10 天）过境免签 57 国名单内（欧洲 40 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 834
+    },
+    {
+      "id": 100,
+      "topic": "entry_nationality",
+      "claim_en": "the United States is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "美国在中国 240 小时（10 天）过境免签 57 国名单内（美洲 6 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 835
+    },
+    {
+      "id": 101,
+      "topic": "entry_nationality",
+      "claim_en": "Canada is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "加拿大在中国 240 小时（10 天）过境免签 57 国名单内（美洲 6 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 836
+    },
+    {
+      "id": 102,
+      "topic": "entry_nationality",
+      "claim_en": "Brazil is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "巴西在中国 240 小时（10 天）过境免签 57 国名单内（美洲 6 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 837
+    },
+    {
+      "id": 103,
+      "topic": "entry_nationality",
+      "claim_en": "Mexico is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "墨西哥在中国 240 小时（10 天）过境免签 57 国名单内（美洲 6 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 838
+    },
+    {
+      "id": 104,
+      "topic": "entry_nationality",
+      "claim_en": "Argentina is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "阿根廷在中国 240 小时（10 天）过境免签 57 国名单内（美洲 6 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 839
+    },
+    {
+      "id": 105,
+      "topic": "entry_nationality",
+      "claim_en": "Chile is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "智利在中国 240 小时（10 天）过境免签 57 国名单内（美洲 6 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 840
+    },
+    {
+      "id": 106,
+      "topic": "entry_nationality",
+      "claim_en": "Australia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "澳大利亚在中国 240 小时（10 天）过境免签 57 国名单内（大洋洲 2 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 841
+    },
+    {
+      "id": 107,
+      "topic": "entry_nationality",
+      "claim_en": "New Zealand is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "新西兰在中国 240 小时（10 天）过境免签 57 国名单内（大洋洲 2 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 842
+    },
+    {
+      "id": 108,
+      "topic": "entry_nationality",
+      "claim_en": "South Korea is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "韩国在中国 240 小时（10 天）过境免签 57 国名单内（亚洲 9 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 843
+    },
+    {
+      "id": 109,
+      "topic": "entry_nationality",
+      "claim_en": "Japan is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "日本在中国 240 小时（10 天）过境免签 57 国名单内（亚洲 9 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 844
+    },
+    {
+      "id": 110,
+      "topic": "entry_nationality",
+      "claim_en": "Singapore is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "新加坡在中国 240 小时（10 天）过境免签 57 国名单内（亚洲 9 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 845
+    },
+    {
+      "id": 111,
+      "topic": "entry_nationality",
+      "claim_en": "Brunei is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "文莱在中国 240 小时（10 天）过境免签 57 国名单内（亚洲 9 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 846
+    },
+    {
+      "id": 112,
+      "topic": "entry_nationality",
+      "claim_en": "the United Arab Emirates is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "阿联酋在中国 240 小时（10 天）过境免签 57 国名单内（亚洲 9 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 847
+    },
+    {
+      "id": 113,
+      "topic": "entry_nationality",
+      "claim_en": "Qatar is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "卡塔尔在中国 240 小时（10 天）过境免签 57 国名单内（亚洲 9 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 848
+    },
+    {
+      "id": 114,
+      "topic": "entry_nationality",
+      "claim_en": "Indonesia is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "印度尼西亚在中国 240 小时（10 天）过境免签 57 国名单内（亚洲 9 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 849
+    },
+    {
+      "id": 115,
+      "topic": "entry_nationality",
+      "claim_en": "Vietnam is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "越南在中国 240 小时（10 天）过境免签 57 国名单内（亚洲 9 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 850
+    },
+    {
+      "id": 116,
+      "topic": "entry_nationality",
+      "claim_en": "Kyrgyzstan is one of the 57 countries covered by China's 240-hour (10-day) visa-free transit. Ordinary-passport holders with a confirmed onward ticket to a third country or region may enter visa-free at any of the 65 open ports across 24 provincial-level regions and stay and travel within the permitted area for up to 10 days.",
+      "claim_zh": "吉尔吉斯斯坦在中国 240 小时（10 天）过境免签 57 国名单内（亚洲 9 国）。持普通护照和已确定日期、行程的前往第三国（地区）联程客票，可从 24 个省份 65 个开放口岸中任一口岸免签入境，在规定区域停留活动不超过 10 天。",
+      "value": "240 hours (10 days)",
+      "unit": "hours",
+      "figure": "240 hours (10 days) hours",
+      "source": {
+        "name": "National Immigration Administration — Transit Visa-Free Policy (国家移民管理局·过境免签政策)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 851
+    },
+    {
+      "id": 117,
+      "topic": "entry_nationality",
+      "claim_en": "Eligible foreign nationals can depart for China from any country or region to use the unilateral visa-free policy; there is no requirement to travel from their own country.",
+      "claim_zh": "符合免签来华条件的外国人可从中国境外任何国家（地区）出发，不要求从国籍国出发。",
+      "value": "departure from any country or region",
+      "unit": "visa-free departure rule",
+      "figure": "departure from any country or region visa-free departure rule",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9008
+    },
+    {
+      "id": 118,
+      "topic": "entry_nationality",
+      "claim_en": "The unilateral visa-free policy applies to all sea, land and air ports open to foreign nationals, except where laws, regulations or bilateral arrangements specify otherwise; those arriving by private transport must additionally complete the procedures for the entry and exit of the means of transport.",
+      "claim_zh": "单方面免签适用于所有对外国人开放的海陆空口岸（法律法规或双边安排另有规定的除外）；乘自备交通工具来华的，还应按中国有关法律法规办理自备交通工具进出境手续。",
+      "value": "all sea, land and air ports",
+      "unit": "port scope",
+      "figure": "all sea, land and air ports port scope",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9009
+    },
+    {
+      "id": 119,
+      "topic": "entry_nationality",
+      "claim_en": "The visa-free stay is counted from the day after entry and runs for 30 calendar days.",
+      "claim_zh": "免签入境停留期限自入境次日起计算，可连续停留30个自然日。",
+      "value": "30 calendar days from the day after entry",
+      "unit": "stay calculation",
+      "figure": "30 calendar days from the day after entry stay calculation",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9010
+    },
+    {
+      "id": 120,
+      "topic": "entry_nationality",
+      "claim_en": "A foreign national planning to stay in China for more than 30 days must obtain a visa matching the purpose of stay in advance from a Chinese embassy or consulate; if there are legitimate and sufficient reasons to stay longer after entering visa-free, they must apply to the exit-entry administration of a public security authority for a stay permit.",
+      "claim_zh": "外国人如拟在华停居留超过30日，应事先在中国驻外使领馆办理与来华事由相符的签证；如适用免签政策入境后因合理正当事由需继续在华停留的，应向公安机关出入境管理机构申请办理停留证件。",
+      "value": "visa in advance, or stay permit after entry",
+      "unit": "extension route",
+      "figure": "visa in advance, or stay permit after entry extension route",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9011
+    },
+    {
+      "id": 121,
+      "topic": "entry_nationality",
+      "claim_en": "Eligible foreign nationals may use visa-free entry multiple times; currently there is no restriction on the number of visa-free entries or on total days of stay, but travellers must not engage in activities inconsistent with the purpose of entry.",
+      "claim_zh": "外国人如符合免签来华条件，可多次适用免签政策来华，目前对免签次数、总停留天数暂无限制，但应注意不得从事与入境事由不符的活动。",
+      "value": "no cap on entries or total days",
+      "unit": "entry frequency",
+      "figure": "no cap on entries or total days entry frequency",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9012
+    },
+    {
+      "id": 122,
+      "topic": "entry_nationality",
+      "claim_en": "Foreign nationals eligible for the visa-free policy do not need to declare in advance to Chinese embassies or consulates before entering China.",
+      "claim_zh": "符合条件的外国人适用免签政策来华无需事先向中国驻外使领馆申报。",
+      "value": "no advance declaration required",
+      "unit": "pre-travel step",
+      "figure": "no advance declaration required pre-travel step",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9013
+    },
+    {
+      "id": 123,
+      "topic": "entry_nationality",
+      "claim_en": "Foreign nationals who meet the conditions for visa-free entry qualify whether they travel in a tour group or independently.",
+      "claim_zh": "符合免签来华条件的外国人，无论是参加旅游团组，还是个人旅游，都可适用免签政策入境。",
+      "value": "groups and individuals alike",
+      "unit": "traveller type",
+      "figure": "groups and individuals alike traveller type",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9014
+    },
+    {
+      "id": 124,
+      "topic": "entry_nationality",
+      "claim_en": "Minors are subject to the same conditions as adults for visa-free entry to China.",
+      "claim_zh": "未成年人与成年人适用免签政策来华条件相同。",
+      "value": "same conditions as adults",
+      "unit": "minor requirement",
+      "figure": "same conditions as adults minor requirement",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9015
+    },
+    {
+      "id": 125,
+      "topic": "entry_nationality",
+      "claim_en": "Foreign nationals must hold a valid ordinary passport to enter China under the visa-free policy, with validity sufficient for the planned stay; holders of travel documents, temporary or emergency documents other than ordinary passports are not eligible.",
+      "claim_zh": "外国人需持有效普通护照来华，有效期须满足在华旅行需要；持旅行证、临时或紧急证件等普通护照以外证件的外国人不适用免签政策来华。",
+      "value": "ordinary passport only",
+      "unit": "document type",
+      "figure": "ordinary passport only document type",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9016
+    },
+    {
+      "id": 126,
+      "topic": "entry_nationality",
+      "claim_en": "Foreign nationals coming to China for sports competitions, conferences and exhibitions, or study tours (summer or winter camps) and staying no more than 30 days fall within the visa-free scope, provided they hold a valid ordinary passport.",
+      "claim_zh": "来华参加体育赛事、会展、研学活动（夏/冬令营）且在华停留不超过30天的人员属于免签范围，但需持有效普通护照。",
+      "value": "30 days or less, ordinary passport required",
+      "unit": "purpose of visit",
+      "figure": "30 days or less, ordinary passport required purpose of visit",
+      "source": {
+        "name": "中国领事服务网 · FAQs on Visa-free Entry into China",
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 9017
+    }
+  ]
+}
